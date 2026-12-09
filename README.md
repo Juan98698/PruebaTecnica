@@ -19,5 +19,5 @@ cada testimonio por su enlace.
 Me concentré en que la página se pudiera leer en un celular. Revisé por separado
 el ancho de la página y el desplazamiento de los testimonios.
 ## Extras y uso de IA
-No hice los extras. Usé ChatGPT como apoyo para preparar ejemplos, ordenar los
-commits y escribir la documentación. Dejé el registro en PROMPTS.md.
+No hice los extras. Usé ChatGPT como apoyo para generacion de imagenes, guia en comandos de git ya que no habia creado la rama secundaria y estaba haciendo todos los commits en la principal.
+recalco que use la IA para acomodar el simulacro que hice de riwi quiz ya que era muy similar al de la prueba por lo que lo iba desarrollando y poreguntando
