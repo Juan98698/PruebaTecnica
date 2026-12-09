@@ -1,2 +1,23 @@
-# Valhalla
-Página que presenta el servicio de auditoría de software de Valhalla.
+ Valhalla
+Landing de una página para presentar el servicio de auditoría de software de Valhalla.
+Autor: Juan Manuel Cardona Betancur· Clan: Tesla · Cohorte: 8
+- Repositorio: [URL DEL REPOSITORIO]
+- Sitio publicado: [URL DE GITHUB PAGES]
+## Capturas
+- [Vista móvil de 375 px](./assets/img/mobile-375.png)
+(./assets/img/mobile-375Dos.png)
+- [Vista de escritorio de 1440 px](./assets/img/desktop-1440.png)
+(./assets/img/desktopDos-1440.png)
+- [Resultado del validador HTML] 
+## Decisiones
+- Usé un solo título principal. Cambié el color de una parte para destacar el mensaje.
+- En celular dejé el texto y la foto uno debajo del otro. En pantallas anchas usé Grid
+para ponerlos lado a lado.
+- El menú y las preguntas se abren con controles de HTML. Los indicadores llevan a
+cada testimonio por su enlace.
+## Reto
+Me concentré en que la página se pudiera leer en un celular. Revisé por separado
+el ancho de la página y el desplazamiento de los testimonios.
+## Extras y uso de IA
+No hice los extras. Usé ChatGPT como apoyo para preparar ejemplos, ordenar los
+commits y escribir la documentación. Dejé el registro en PROMPTS.md.
