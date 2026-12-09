@@ -11,7 +11,26 @@
 
 <body>
     <header id="home" class="site-header page-width">
-        <a href="#home">Valhalla</a>
+        <a class="site-brand" href="#home">Valhalla</a>
+        <nav class="site-nav" aria-label="Principal">
+            <ul class="desktop-links" role="list">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#faq">Preguntas</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+            </ul>
+            <details class="mobile-nav">
+                <summary>Menú</summary>
+                <ul role="list">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                </ul>
+            </details>
+        </nav>
     </header>
     <main id="main-content">
         <section id="hero" class="hero page-width" aria-labelledby="hero-title">
@@ -133,6 +152,14 @@
     </main>
     <footer class="site-footer">
         <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+        <nav aria-label="Pie de página">
+            <ul class="footer-links" role="list">
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+                <li><a href="#home">Volver arriba ↑</a></li>
+            </ul>
+        </nav>
     </footer>
 </body>
 
