@@ -1,8 +1,8 @@
  Valhalla
 Landing de una página para presentar el servicio de auditoría de software de Valhalla.
 Autor: Juan Manuel Cardona Betancur· Clan: Tesla · Cohorte: 8
-- Repositorio: [URL DEL REPOSITORIO]
-- Sitio publicado: [URL DE GITHUB PAGES]
+- Repositorio: [[URL DEL REPOSITORIO](https://github.com/Juan98698/valhalla-landing-JuanManuel-Cardona.git)]
+- Sitio publicado: [[URL DE GITHUB PAGES](https://juan98698.github.io/valhalla-landing-JuanManuel-Cardona/)]
 ## Capturas
 - Vista móvil de 375 px:
   - [Vista móvil 1](./assets/img/mobile-375.png)
