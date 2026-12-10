@@ -4,11 +4,13 @@ Autor: Juan Manuel Cardona Betancur· Clan: Tesla · Cohorte: 8
 - Repositorio: [URL DEL REPOSITORIO]
 - Sitio publicado: [URL DE GITHUB PAGES]
 ## Capturas
-- [Vista móvil de 375 px](./assets/img/mobile-375.png)
-(./assets/img/mobile-375Dos.png)
-- [Vista de escritorio de 1440 px](./assets/img/desktop-1440.png)
-(./assets/img/desktopDos-1440.png)
-- [Resultado del validador HTML] 
+- Vista móvil de 375 px:
+  - [Vista móvil 1](./assets/img/mobile-375.png)
+  - [Vista móvil 2](./assets/img/mobile-375Dos.png)
+- Vista de escritorio de 1440 px:
+  - [Vista de escritorio 1](./assets/img/desktop-1440.png)
+  - [Vista de escritorio 2](./assets/img/desktop-1440Dos.png)
+- [Resultado del validador HTML](./assets/img/Screenshot%20From%202026-12-10%2007-17-09.png) 
 ## Decisiones
 - Usé un solo título principal. Cambié el color de una parte para destacar el mensaje.
 - En celular dejé el texto y la foto uno debajo del otro. En pantallas anchas usé Grid
